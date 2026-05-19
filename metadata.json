@@ -1,0 +1,6 @@
+{
+  "name": "Loom & Letter - Conversion Copywriting Lab",
+  "description": "An interactive ecommerce simulator and sandbox demonstrating high-conversion copywriting strategies across the 12 key brand touchpoints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
